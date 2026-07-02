@@ -1,7 +1,5 @@
-# ASERIA BACKEND BY vzko
+# ASERIA REDIRECT BY vzko
 
-pls dont supp the LICENSE or you get banned.
+this Redirect made by Vzko
 
-Thank to buy this backend made by Vzko
-
-big speedrun in 7days.
+big speedrun in 2days.
