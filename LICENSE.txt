@@ -1,4 +1,4 @@
-Copyright (c) 2026 AseriaBackend
+Copyright (c) 2026 Aseria Redirect
 
 Tous droits réservés.
 
